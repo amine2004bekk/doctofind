@@ -1,0 +1,6 @@
+business_name,type,address,city,state,zip_code,phone,email,facebook,instagram,twitter,yelp,has_website,notes
+Joe's Coffee Shop,Cafe,"123 Main St, New York, NY 10001",New York,NY,10001,(212) 555-0123,info@joescoffee.com,facebook.com/joescoffee,instagram.com/joescoffee,,yelp.com/biz/joes-coffee-shop-new-york,No,"Small local cafe, active on social media"
+Maria's Taqueria,Restaurant,"456 Oak Ave, Los Angeles, CA 90001",Los Angeles,CA,90001,(323) 555-0456,,facebook.com/mariastaqueria,instagram.com/mariastaqueria,,yelp.com/biz/marias-taqueria-los-angeles,No,Family-owned Mexican restaurant
+The Corner Diner,Restaurant,"789 Elm St, Chicago, IL 60601",Chicago,IL,60601,(312) 555-0789,contact@cornerdiner.com,,instagram.com/cornerdiner,twitter.com/cornerdiner,yelp.com/biz/corner-diner-chicago,No,Classic American diner
+Brew & Bean Cafe,Cafe,"321 Pine St, Seattle, WA 98101",Seattle,WA,98101,(206) 555-0321,hello@brewandbean.com,facebook.com/brewandbean,instagram.com/brewandbean,,,No,Specialty coffee and pastries
+Sunset Pizza House,Restaurant,"654 Beach Blvd, Miami, FL 33139",Miami,FL,33139,(305) 555-0654,,facebook.com/sunsetpizza,,,yelp.com/biz/sunset-pizza-house-miami,No,Pizza and Italian cuisine
